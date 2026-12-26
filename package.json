@@ -1,0 +1,16 @@
+{
+  "name": "northeza-os",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "engines": {"node": ">=24 <25"},
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "check": "npm run typecheck && npm test",
+    "start": "node apps/api/src/server.ts",
+    "package": "node scripts/package.mjs"
+  },
+  "devDependencies": {"@types/node": "24.10.0", "typescript": "5.9.3"}
+}
